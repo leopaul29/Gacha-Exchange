@@ -1,4 +1,4 @@
-package com.gachaexchange;
+package com.gachax;
 
 
 import org.springframework.boot.SpringApplication;

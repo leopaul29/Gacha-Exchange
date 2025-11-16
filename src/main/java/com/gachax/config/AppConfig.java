@@ -1,4 +1,4 @@
-package com.gachaexchange.config;
+package com.gachax.config;
 
 
 import org.springframework.context.annotation.Configuration;
