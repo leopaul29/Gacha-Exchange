@@ -1,4 +1,4 @@
-package com.gachaexchange.domain;
+package com.gachax.domain;
 
 import java.math.BigDecimal;
 
