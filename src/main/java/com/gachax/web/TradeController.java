@@ -1,7 +1,7 @@
-package com.gachaexchange.web;
+package com.gachax.web;
 
-import com.gachaexchange.domain.Trade;
-import com.gachaexchange.service.TradeEngineService;
+import com.gachax.domain.Trade;
+import com.gachax.service.TradeEngineService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.*;
