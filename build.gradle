@@ -6,7 +6,12 @@ plugins {
 
 group = "com.gachaexchange"
 version = "0.0.1-SNAPSHOT"
-java.sourceCompatibility = JavaVersion.VERSION_23
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}
 
 repositories { mavenCentral() }
 
@@ -16,5 +21,16 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-data-redis")
     implementation("org.springframework.kafka:spring-kafka")
     implementation("io.micrometer:micrometer-registry-prometheus")
+    implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+
+    // Lombok
+    compileOnly("org.projectlombok:lombok")
+    annotationProcessor("org.projectlombok:lombok")
+    testCompileOnly("org.projectlombok:lombok")
+    testAnnotationProcessor("org.projectlombok:lombok")
+
+    // SLF4J (optionnel, Spring Boot l’inclut déjà)
+    implementation("org.slf4j:slf4j-api:2.0.12")
+
     testImplementation("org.springframework.boot:spring-boot-starter-test")
 }
