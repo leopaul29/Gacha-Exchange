@@ -3,6 +3,8 @@ package com.gachax;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.scheduling.annotation.EnableAsync;
+import org.springframework.scheduling.annotation.EnableScheduling;
 /*
  * ┌────────────────────────────────────────────────────────────────┐
  * │ GACHA EXCHANGE – Anime Trading Simulator (Spring Boot 3.5) │
@@ -16,6 +18,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  */
 
 @SpringBootApplication
+@EnableScheduling
+@EnableAsync
 public class GachaExchangeApplication {
     public static void main(String[] args) {
         SpringApplication.run(GachaExchangeApplication.class, args);
