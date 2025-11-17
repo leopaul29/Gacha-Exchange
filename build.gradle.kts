@@ -9,7 +9,7 @@ version = "0.0.1-SNAPSHOT"
 
 java {
     toolchain {
-        languageVersion.set(JavaLanguageVersion.of(17))
+        languageVersion.set(JavaLanguageVersion.of(25))
     }
 }
 
@@ -35,7 +35,7 @@ dependencies {
 
     // SLF4J (optionnel, Spring Boot l’inclut déjà)
     implementation("org.slf4j:slf4j-api:2.0.12")
-    
+
     // Database
     runtimeOnly("org.postgresql:postgresql")
 
@@ -47,4 +47,8 @@ dependencies {
     testImplementation("io.projectreactor:reactor-test")
     testImplementation("org.testcontainers:testcontainers")
     testImplementation("org.testcontainers:postgresql")
+}
+
+tasks.withType<Test> {
+    useJUnitPlatform()
 }
